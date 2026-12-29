@@ -3,6 +3,10 @@ Gaber Yebego Adragot Dirigit (ጋብር የበጎ አድራጎት ድርጅት)
 
 Official website for **Gaber Yebego Adragot Dirigit**, built to share our mission, community stories, and ongoing charity work.
 
+## Live Website
+
+[Visit the Gaber Charity website](https://northstar-eagmvjmd.manus.space)
+
 ## Features
 
 * **Multi-Language Support:** Full translation across English, Amharic (አማርኛ), and Gurage.
