@@ -1,37 +1,22 @@
-# gaber-charity-# gaber# 
-Gaber Yebego Adragot Dirigit (ጋብር የበጎ አድራጎት ድርጅት)
+# Gaber Charity Organization Website (ጋብር የበጎ አድራጎት ድርጅት)
 
-Official website for **Gaber Yebego Adragot Dirigit**, built to share our mission, community stories, and ongoing charity work.
-
-## Live Website
-
-[Visit the Gaber Charity website](https://northstar-eagmvjmd.manus.space)
+Official website for **Gaber Yebego Adragot Dirigit**, a community-driven non-profit organization supporting vulnerable families, students, and elders in Ezha District (Gurage Zone) and across Ethiopia, in partnership with **Gaber Support Group in North America Inc. (GSG-NA)**.
 
 ## Features
+- **Trilingual Support:** Instant switching between **English**, **Amharic (አማርኛ)**, and **Gurage (ጉራጊኛ)**.
+- **Interactive Activities Gallery:** Hover over photos to preview dates and click to open a slide-in story panel.
+- **Service Flip Cards:** Interactive cards showcasing Education Support, Elderly & Medical Care, and Livelihood Empowerment.
+- **Built-in Admin Dashboard:** Password-protected dashboard (`gaber2026`) to add new activity photos, publish or delete blog posts, and view contact form messages using `localStorage`.
 
-* **Multi-Language Support:** Full translation across English, Amharic (አማርኛ), and Gurage.
-* **About Us (ስለ እኛ):** Covers our founding story (**ተመሰረተ**) — *When (መቼ)*, *Where (የት)*, *For Whom (ለማን)*, and *Why (ለምን)*.
-* **Interactive Story Gallery:** 
-  * Photos paired with dates.
-  * **Hover Popup:** Quick preview when hovering over an image.
-  * **Slide-In Story:** Full story slides open when an image is clicked.
-* **Blog:** News, field updates, and community stories.
-* **Contact Us:** Verified contact channels and direct outreach section.
-
-## Built With
-
-* HTML5
-* CSS3
-* JavaScript
-
-## Project Checklist
-
-- [ ] Ensure 100% consistent language switching across all text on the site
-- [ ] Review and finalize all blog posts and media
-- [ ] Properly place and lock the official Gaber logo across all pages
-- [ ] Verify all phone numbers, emails, and addresses in the Contact Us section
+## Project Structure
+```text
+gaber-charity-website/
+├── index.html   # Main page structure and sections
+├── style.css    # Responsive styling, animations, and layout
+├── script.js    # Language switcher, gallery drawer, and admin logic
+└── README.md    # Project documentation
+```
 
 ## How to Run
-
-1. Download or clone this repository.
-2. Open `index.html` in any web browser.
+1. Clone or download this repository.
+2. Open `index.html` in any modern web browser.
